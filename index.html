@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="No Gaps! is a fast casual traffic game for iPhone and iPad. Ride close, build audacity, charge nitro, and leave no gaps.">
+  <meta property="og:title" content="No Gaps!">
+  <meta property="og:description" content="The road is shared. The rider missed that memo.">
+  <meta property="og:image" content="assets/app-icon.png">
+  <title>No Gaps! — Casual Traffic Game</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="No Gaps home">
+      <img src="assets/app-icon.png" alt="" width="46" height="46">
+      <span>No Gaps!</span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#how-to-play">Rules</a>
+      <a href="#strategy">Strategy</a>
+      <a href="#support">Support</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Casual action for iPhone and iPad</p>
+        <h1>No lane is yours.<br><span>No gap is safe.</span></h1>
+        <p class="hero-text">
+          Slip through traffic, ride shamelessly close to cars, charge your
+          nitro, and turn every near miss into more time.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" id="app-store-link" href="https://apps.apple.com/" rel="noopener">
+            <span class="apple-mark" aria-hidden="true">●</span>
+            <span><small>Download on the</small>App Store</span>
+          </a>
+          <a class="button button-secondary" href="#how-to-play">How to play</a>
+        </div>
+        <p class="availability-note">Requires iOS 17 or later.</p>
+      </div>
+
+      <div class="game-card" aria-label="No Gaps gameplay illustration">
+        <div class="road" aria-hidden="true">
+          <span class="lane lane-1"></span>
+          <span class="lane lane-2"></span>
+          <span class="lane lane-3"></span>
+          <span class="lane lane-4"></span>
+          <img class="traffic traffic-left" src="assets/car-blue.png" alt="">
+          <img class="traffic traffic-right" src="assets/car-red.png" alt="">
+          <div class="rider-glow"></div>
+          <img class="rider" src="assets/rider-yellow.png" alt="">
+          <div class="score-chip">AUDACITY <strong>03 777</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-to-play">
+      <div class="section-heading">
+        <p class="eyebrow">The rules are suspiciously simple</p>
+        <h2>Ride close. Stay alive.</h2>
+      </div>
+      <div class="card-grid">
+        <article class="info-card">
+          <span class="step">01</span>
+          <h3>Move through traffic</h3>
+          <p>Drag left and right to steer across five lanes. Cars keep moving and may change lanes later in the run.</p>
+        </article>
+        <article class="info-card">
+          <span class="step">02</span>
+          <h3>Farm audacity</h3>
+          <p>Pass close to a car without touching it. The tighter the gap, the bigger the time and score bonus.</p>
+        </article>
+        <article class="info-card">
+          <span class="step">03</span>
+          <h3>Unleash nitro</h3>
+          <p>Fifteen dangerous passes fill the audacity meter. Double-tap when it is full and become fast and fearless.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section strategy" id="strategy">
+      <div class="strategy-copy">
+        <p class="eyebrow">A little strategy, not too much thinking</p>
+        <h2>How to be efficiently reckless</h2>
+        <ul class="tips">
+          <li>
+            <strong>Do not hug the screen edge.</strong>
+            Keep enough room to dodge a sudden lane change.
+          </li>
+          <li>
+            <strong>Build a rhythm.</strong>
+            One clean near miss after another grows the combo and keeps the timer healthy.
+          </li>
+          <li>
+            <strong>Save nitro for traffic.</strong>
+            Nitro makes you invulnerable, so use it when the road gets crowded rather than on an empty stretch.
+          </li>
+        </ul>
+      </div>
+      <aside class="reward-card">
+        <img src="assets/crystal.png" alt="Blue crystal" width="104" height="104">
+        <p class="reward-number">100,000</p>
+        <h3>audacity points</h3>
+        <p>Earn one crystal for every cumulative 100,000 points, even across multiple runs.</p>
+      </aside>
+    </section>
+
+    <section class="section support-section" id="support">
+      <div>
+        <p class="eyebrow">Something went sideways?</p>
+        <h2>We can help.</h2>
+        <p>For gameplay, purchases, advertising, or technical questions, contact the No Gaps! support team.</p>
+      </div>
+      <a class="support-mail" href="mailto:info.promobilemedia@icloud.com">
+        info.promobilemedia@icloud.com
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="current-year">2026</span> Pro Mobile Media. No Gaps!</p>
+    <div>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support</a>
+    </div>
+  </footer>
+</body>
+</html>
